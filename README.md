@@ -22,7 +22,7 @@
 
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sherif8384&show_icons=true&theme=radical" alt="sherif8384's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=sherif8384&show_icons=true&theme=radical" alt="sherif8384s GitHub Stats" />
   <br/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sherif8384&layout=compact&theme=radical" alt="Top Langs" />
 </div>
