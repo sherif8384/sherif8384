@@ -1,16 +1,28 @@
-## Hi there 👋
+<h1>Hi I'm Sherif Sayed </h1>
+<h2>I'm frontend web developer.</h2>
 
-<!--
-**sherif8384/sherif8384** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+ <h3> A passionate frontend developer from Egypt</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h3 align="left"></h3>
+<p align="left">
+</p>
+
+### 🛠 Skills:
+<p align="left">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="60" height="60"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="60" height="60"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="50" height="50"/>
+</p>
+
+
+
+
+
+
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=sherif8384&show_icons=true&theme=radical" alt="sherif8384's GitHub Stats" />
+  <br/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sherif8384&layout=compact&theme=radical" alt="Top Langs" />
+</div>
